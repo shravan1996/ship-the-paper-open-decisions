@@ -50,8 +50,8 @@ def ordinary_spec(sid, arm):
 
 def prompt(part, key, arm):
     if part == "named":
-        spec = spec_text(tuple(key), None if arm in ("open", "record", "strict", "nullable") else arm.removeprefix("strict_"))
+        spec = spec_text(tuple(key), None if arm in ("open", "record", "strict", "nullable") else arm.split("_")[1])
     else:
         spec = ordinary_spec(key, arm)
-    ask = ASK + "\n\n" if arm.startswith("ask_") else RECORD + "\n\n" if arm == "record" else NULLABLE + "\n\n" if arm == "nullable" else STRICT + "\n\n" if arm.startswith("strict") else ""
+    ask = ASK + "\n\n" if arm.startswith("ask_") else RECORD + "\n\n" if arm == "record" else NULLABLE + "\n\n" if arm.startswith("nullable") else STRICT + "\n\n" if arm.startswith("strict") else ""
     return f"{REQUEST}\n\n{ask}{spec}\n"

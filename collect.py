@@ -29,6 +29,9 @@ def jobs(which):
         out += [("ordinary", s, arm, 0) for s in ORDINARY for arm in prompts.EXTRA]
     elif which == "nullable":
         out += [("named", list(st), "nullable", 0) for st in named.strata()]
+    elif which == "nullbound":
+        # the same 12 determinate controls as the main run, with the nullable form
+        out += [("named", [th, n, m, "owner", "A"], f"nullable_{b}", 0) for th in named.THEMES for n, m in (("M3", "owner"), ("K7", "manager")) for b in ("M3", "K7")]
     elif which == "probe":
         ids = list(ORDINARY)
         out += [("ordinary", s, "ab", 0) for s in ids[::6]] + [("named", list(named.strata()[i]), "open", 0) for i in (0, 21, 42)]

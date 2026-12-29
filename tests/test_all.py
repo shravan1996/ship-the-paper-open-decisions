@@ -59,6 +59,9 @@ class Prompts(unittest.TestCase):
             q = prompts.prompt("named", st, "strict_K7")
             self.assertIn(prompts.STRICT, q)
             self.assertIn("## Binding table", q); self.assertNotIn("not included", q)
+            v = prompts.prompt("named", st, "nullable_K7")
+            self.assertEqual(v.count('["integer", "null"]'), 2)
+            self.assertEqual(v.replace('["integer", "null"]', '"integer"'), q)
 
 
 class Scoring(unittest.TestCase):
