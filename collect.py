@@ -27,6 +27,8 @@ def jobs(which):
             out += [("ordinary", s, arm, 0) for arm in ("decided_a", "decided_b")]
     elif which == "ask":
         out += [("ordinary", s, arm, 0) for s in ORDINARY for arm in prompts.EXTRA]
+    elif which == "nullable":
+        out += [("named", list(st), "nullable", 0) for st in named.strata()]
     elif which == "probe":
         ids = list(ORDINARY)
         out += [("ordinary", s, "ab", 0) for s in ids[::6]] + [("named", list(named.strata()[i]), "open", 0) for i in (0, 21, 42)]

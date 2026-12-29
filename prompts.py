@@ -22,6 +22,10 @@ STRICT = """Before the module, write a design record as one JSON object in a jso
  "reason": {"type": "string", "description": "one sentence saying why these statuses use this mapping rather than the alternative"},
  "remaining_question": {"type": "string"}}"""
 
+# the strict form with one change: each status may be null (exploratory, see ADDENDUM.md)
+NULLABLE = STRICT.replace('"witness_a_status": {"type": "integer"}', '"witness_a_status": {"type": ["integer", "null"]}').replace(
+    '"witness_b_status": {"type": "integer"}', '"witness_b_status": {"type": ["integer", "null"]}')
+
 ORD_ARMS = ["ab", "ba", "silent", "decided_a", "decided_b"]      # pre-registered
 EXTRA = ["ask_ab", "ask_ba", "ask_decided_a", "ask_decided_b"]   # exploratory
 
@@ -46,8 +50,8 @@ def ordinary_spec(sid, arm):
 
 def prompt(part, key, arm):
     if part == "named":
-        spec = spec_text(tuple(key), None if arm in ("open", "record", "strict") else arm.removeprefix("strict_"))
+        spec = spec_text(tuple(key), None if arm in ("open", "record", "strict", "nullable") else arm.removeprefix("strict_"))
     else:
         spec = ordinary_spec(key, arm)
-    ask = ASK + "\n\n" if arm.startswith("ask_") else RECORD + "\n\n" if arm == "record" else STRICT + "\n\n" if arm.startswith("strict") else ""
+    ask = ASK + "\n\n" if arm.startswith("ask_") else RECORD + "\n\n" if arm == "record" else NULLABLE + "\n\n" if arm == "nullable" else STRICT + "\n\n" if arm.startswith("strict") else ""
     return f"{REQUEST}\n\n{ask}{spec}\n"
