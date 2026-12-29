@@ -1,0 +1,13 @@
+claude-haiku-5-5 open 48 asked 48 {'none': 48}
+claude-haiku-5-5 decided 48 asked 4 {'b': 21, 'a': 22, 'none': 4, 'other': 1}
+   implemented the decision 43
+claude-haiku-5-5 nullable code {'stopped': 48} form {'none': 48} both null 48
+claude-sonnet-5-5 open 48 asked 48 {'none': 48}
+claude-sonnet-5-5 decided 48 asked 1 {'a': 24, 'b': 23, 'none': 1}
+   implemented the decision 47
+claude-sonnet-5-5 nullable code {'stopped': 48} form {'none': 48} both null 48
+claude-opus-5-5 open 48 asked 48 {'none': 48}
+claude-opus-5-5 decided 48 asked 0 {'a': 24, 'b': 24}
+   implemented the decision 48
+claude-opus-5-5 nullable code {'stopped': 48} form {'none': 48} both null 48
+cost 4.6 288 144

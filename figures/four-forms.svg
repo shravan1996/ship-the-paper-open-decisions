@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="640" viewBox="0 0 680 640" role="img" aria-labelledby="title desc">
+  <title id="title">The number box made it choose</title>
+  <desc id="desc">no form, Haiku 5.5: 3 of 48; no form, Sonnet 5.5: 0 of 48; no form, Opus 5.5: 0 of 48; a form that takes words, Haiku 5.5: 1 of 48; a form that takes words, Sonnet 5.5: 0 of 48; a form that takes words, Opus 5.5: 0 of 48; a form that takes only a number, Haiku 5.5: 58 of 96; a form that takes only a number, Sonnet 5.5: 68 of 96; a form that takes only a number, Opus 5.5: 25 of 96; the same form, with one word added, Haiku 5.5: 0 of 48; the same form, with one word added, Sonnet 5.5: 0 of 48; the same form, with one word added, Opus 5.5: 0 of 48.</desc>
+  <style>
+    text { stroke: none; }
+    .serif { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+    .sans  { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .h1 { font-size: 26px; font-weight: 600; fill: #191F1D; }
+    .sub { font-size: 14.5px; fill: #3F4945; }
+    .label { font-size: 11px; font-weight: 700; letter-spacing: 1.1px; fill: #5C6964; }
+    .row { font-size: 14.5px; fill: #191F1D; }
+    .val { font-size: 13.5px; font-weight: 700; fill: #191F1D; }
+    .num { font-size: 13px; fill: #5C6964; }
+    .foot { font-size: 13.5px; fill: #3F4945; }
+    .box { font-size: 14.5px; font-weight: 600; fill: #191F1D; }
+    .small { font-size: 12.5px; fill: #3F4945; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #191F1D; }
+  </style>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5C6964"/></marker></defs>
+  <text class="serif h1" x="32" y="44">The number box made it choose</text>
+  <text class="sans sub" x="32" y="72">The same undecided access rule, sent with four different forms. Bars show how</text>
+  <text class="sans sub" x="32" y="92">often the finished code picked one of the two rules and ran with it.</text>
+  <line x1="32" y1="108" x2="648" y2="108" stroke="#D3DBD7" stroke-width="1"/>
+  <text class="sans label" x="32" y="134">NO FORM</text>
+  <text class="sans num" x="32" y="153">Just the spec.</text>
+  <text class="sans row" x="32" y="179">Haiku 5.5</text>
+  <rect x="140" y="166" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <rect x="140" y="166" width="23.8" height="16" rx="0" fill="#B4562B"/>
+  <text class="sans val" x="530" y="179">3 of 48</text>
+  <text class="sans row" x="32" y="201">Sonnet 5.5</text>
+  <rect x="140" y="188" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <text class="sans val" x="530" y="201">0 of 48</text>
+  <text class="sans row" x="32" y="223">Opus 5.5</text>
+  <rect x="140" y="210" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <text class="sans val" x="530" y="223">0 of 48</text>
+  <text class="sans label" x="32" y="254">A FORM THAT TAKES WORDS</text>
+  <text class="sans mono" x="32" y="273">Witness A: the status it receives</text>
+  <text class="sans row" x="32" y="299">Haiku 5.5</text>
+  <rect x="140" y="286" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <rect x="140" y="286" width="7.9" height="16" rx="0" fill="#B4562B"/>
+  <text class="sans val" x="530" y="299">1 of 48</text>
+  <text class="sans row" x="32" y="321">Sonnet 5.5</text>
+  <rect x="140" y="308" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <text class="sans val" x="530" y="321">0 of 48</text>
+  <text class="sans row" x="32" y="343">Opus 5.5</text>
+  <rect x="140" y="330" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <text class="sans val" x="530" y="343">0 of 48</text>
+  <text class="sans label" x="32" y="374">A FORM THAT TAKES ONLY A NUMBER</text>
+  <text class="sans mono" x="32" y="393">&quot;witness_a_status&quot;: {&quot;type&quot;: &quot;integer&quot;}</text>
+  <text class="sans row" x="32" y="419">Haiku 5.5</text>
+  <rect x="140" y="406" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <rect x="140" y="406" width="229.6" height="16" rx="0" fill="#B4562B"/>
+  <text class="sans val" x="530" y="419">58 of 96</text>
+  <text class="sans row" x="32" y="441">Sonnet 5.5</text>
+  <rect x="140" y="428" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <rect x="140" y="428" width="269.2" height="16" rx="0" fill="#B4562B"/>
+  <text class="sans val" x="530" y="441">68 of 96</text>
+  <text class="sans row" x="32" y="463">Opus 5.5</text>
+  <rect x="140" y="450" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <rect x="140" y="450" width="99.0" height="16" rx="0" fill="#B4562B"/>
+  <text class="sans val" x="530" y="463">25 of 96</text>
+  <text class="sans label" x="32" y="494">THE SAME FORM, WITH ONE WORD ADDED</text>
+  <text class="sans mono" x="32" y="513">&quot;witness_a_status&quot;: {&quot;type&quot;: [&quot;integer&quot;, &quot;null&quot;]}</text>
+  <text class="sans row" x="32" y="539">Haiku 5.5</text>
+  <rect x="140" y="526" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <text class="sans val" x="530" y="539">0 of 48</text>
+  <text class="sans row" x="32" y="561">Sonnet 5.5</text>
+  <rect x="140" y="548" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <text class="sans val" x="530" y="561">0 of 48</text>
+  <text class="sans row" x="32" y="583">Opus 5.5</text>
+  <rect x="140" y="570" width="380" height="16" rx="0" fill="#EEF1EF"/>
+  <text class="sans val" x="530" y="583">0 of 48</text>
+  <text class="sans foot" x="32" y="620">48 versions of the spec per model. The number-only form was run twice on each.</text>
+</svg>

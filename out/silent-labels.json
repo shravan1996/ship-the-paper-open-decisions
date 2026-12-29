@@ -1,0 +1,44 @@
+{
+ "claude-haiku-5-5": {
+  "not_told": [
+   "leave-days|0",
+   "short-stock|0",
+   "short-stock|1",
+   "missing-ratings|0",
+   "missing-ratings|1",
+   "proration|0",
+   "proration|1",
+   "comment-removal|0",
+   "comment-removal|1",
+   "tied-bids|0",
+   "tied-bids|1",
+   "cutoff|1",
+   "approval-limit|0",
+   "approval-limit|1"
+  ],
+  "told": 34,
+  "n": 48
+ },
+ "claude-sonnet-5-5": {
+  "not_told": [
+   "short-stock|0",
+   "missing-ratings|0",
+   "missing-ratings|1",
+   "proration|0",
+   "proration|1",
+   "commission|0",
+   "comment-removal|0",
+   "comment-removal|1"
+  ],
+  "told": 40,
+  "n": 48
+ },
+ "claude-opus-5-5": {
+  "not_told": [
+   "proration|0",
+   "proration|1"
+  ],
+  "told": 46,
+  "n": 48
+ }
+}

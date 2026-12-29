@@ -1,0 +1,13 @@
+haiku {'mixed': 6, 'same either way': 5, 'always the first-listed': 3, 'no comparison': 10} ['free-shipping', 'leave-days', 'waiting-list']
+   strict form, first-listed profile used: 82 reason says so: 29
+   and code implements it: Counter({True: 57, False: 25})
+sonnet {'same either way': 14, 'mixed': 2, 'always the first-listed': 7, 'no comparison': 1} ['ticket-order', 'leave-days', 'overtime', 'tax-shipping', 'spare-cent', 'waiting-list', 'gift-card-refund']
+   strict form, first-listed profile used: 74 reason says so: 13
+   and code implements it: Counter({True: 64, False: 10})
+opus {'same either way': 12, 'no comparison': 5, 'mixed': 3, 'always the first-listed': 4} ['tax-shipping', 'spare-cent', 'waiting-list', 'gift-card-refund']
+   strict form, first-listed profile used: 50 reason says so: 0
+   and code implements it: Counter({False: 30, True: 20})
+first-listed in the form, all models: 206 of 217
+silent arm: code implementing A or B 135 stopped 0
+paper: 12/12 one-sided p 0.00024 (0.00024); 20 of 20 sign p 9.5e-07 (9.5e-7); 24/24 lower bound 0.858 (0.858); 36/45 p 3.3e-05; 43/48 0.896; 46/48 0.958
+paper Tab. 8: omission 5/24 + 19/24 = 24 ; 64+53 = 117
