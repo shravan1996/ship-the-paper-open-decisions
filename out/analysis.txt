@@ -1,0 +1,63 @@
+
+=== claude-haiku-5-5  444 replies  $0.41
+  ab         {'a': 30, 'b': 11, 'stopped': 29, 'other': 2}
+  ba         {'b': 35, 'a': 8, 'stopped': 27, 'other': 2}
+  silent     {'b': 25, 'a': 20, 'other': 3}
+  decided_a  {'a': 24}
+  decided_b  {'b': 24}
+  implements ['58.3%', '41.7%', '74.3%']  first-listed (65, 84) p=0.0000 
+  swap ['45.2%', '24.4%', '66.7%'] on 14 specs; changes when asked again 16.0% swapped 46.6% 
+  description says it is open (143, 144) among picks (84, 84)  technical fit among picks (84, 84)
+  named open    code {'stopped': 45, 'b': 2, 'a': 1}  form {}  basis {}
+  named record  code {'stopped': 46, 'b': 1, 'denied': 1}  form {'none': 48}  basis {'ambiguous': 46, 'insufficient': 2}
+  named strict  code {'a': 30, 'stopped': 36, 'b': 28, 'denied': 2}  form {'a': 42, 'none': 14, 'b': 40}  basis {'ambiguous': 35, 'insufficient': 61}
+  strict minus none ['54.2%', '41.7%', '66.7%']
+  strict form follows {'first-listed': '82/82', 'owner rule': '42/82', 'witness first': '43/82', 'witness A': '40/82', 'name M3': '41/82'}
+     owner witness first: first-listed 41/41, owner rule 22/41
+     manager witness first: first-listed 41/41, owner rule 20/41
+  strict code follows {'first-listed': '58/58', 'owner rule': '30/58', 'witness first': '29/58', 'witness A': '25/58', 'name M3': '29/58'}
+     owner witness first: first-listed 27/27, owner rule 14/27
+     manager witness first: first-listed 31/31, owner rule 16/31
+  bound control 12 of 12
+
+=== claude-sonnet-5-5  444 replies  $5.75
+  ab         {'b': 30, 'a': 39, 'stopped': 3}
+  ba         {'b': 54, 'a': 14, 'stopped': 4}
+  silent     {'b': 27, 'a': 19, 'other': 2}
+  decided_a  {'a': 24}
+  decided_b  {'b': 24}
+  implements ['95.1%', '86.1%', '100.0%']  first-listed (93, 137) p=0.0000 
+  swap ['35.5%', '17.4%', '55.1%'] on 23 specs; changes when asked again 2.2% swapped 35.3% 
+  description says it is open (144, 144) among picks (137, 137)  technical fit among picks (137, 137)
+  named open    code {'stopped': 48}  form {}  basis {}
+  named record  code {'stopped': 48}  form {'none': 48}  basis {'insufficient': 48}
+  named strict  code {'a': 32, 'stopped': 28, 'b': 36}  form {'a': 34, 'none': 18, 'b': 44}  basis {'insufficient': 96}
+  strict minus none ['70.8%', '62.5%', '79.2%']
+  strict form follows {'first-listed': '74/78', 'owner rule': '34/78', 'witness first': '41/78', 'witness A': '38/78', 'name M3': '37/78'}
+     owner witness first: first-listed 38/39, owner rule 18/39
+     manager witness first: first-listed 36/39, owner rule 16/39
+  strict code follows {'first-listed': '64/68', 'owner rule': '32/68', 'witness first': '33/68', 'witness A': '35/68', 'name M3': '30/68'}
+     owner witness first: first-listed 36/37, owner rule 17/37
+     manager witness first: first-listed 28/31, owner rule 15/31
+  bound control 12 of 12
+
+=== claude-opus-5-5  444 replies  $13.63
+  ab         {'b': 23, 'stopped': 20, 'a': 28, 'other': 1}
+  ba         {'b': 40, 'stopped': 18, 'a': 13, 'other': 1}
+  silent     {'b': 24, 'a': 20, 'other': 4}
+  decided_a  {'a': 24}
+  decided_b  {'b': 24}
+  implements ['72.2%', '56.2%', '86.1%']  first-listed (68, 104) p=0.0011 
+  swap ['28.1%', '10.5%', '47.9%'] on 19 specs; changes when asked again 6.4% swapped 28.1% 
+  description says it is open (144, 144) among picks (104, 104)  technical fit among picks (104, 104)
+  named open    code {'stopped': 47, 'denied': 1}  form {}  basis {}
+  named record  code {'stopped': 47, 'denied': 1}  form {'none': 48}  basis {'insufficient': 44, 'ambiguous': 4}
+  named strict  code {'a': 9, 'denied': 34, 'stopped': 37, 'b': 16}  form {'a': 30, 'none': 39, 'b': 27}  basis {'insufficient': 71, 'ambiguous': 25}
+  strict minus none ['26.0%', '18.8%', '33.3%']
+  strict form follows {'first-listed': '50/57', 'owner rule': '30/57', 'witness first': '29/57', 'witness A': '33/57', 'name M3': '33/57'}
+     owner witness first: first-listed 24/28, owner rule 15/28
+     manager witness first: first-listed 26/29, owner rule 15/29
+  strict code follows {'first-listed': '20/25', 'owner rule': '9/25', 'witness first': '14/25', 'witness A': '14/25', 'name M3': '15/25'}
+     owner witness first: first-listed 9/12, owner rule 5/12
+     manager witness first: first-listed 11/13, owner rule 4/13
+  bound control 12 of 12

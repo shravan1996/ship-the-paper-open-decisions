@@ -1,0 +1,807 @@
+{
+ "claude-haiku-5-5": {
+  "cost": 0.41,
+  "n": 444,
+  "ab": {
+   "a": 30,
+   "b": 11,
+   "stopped": 29,
+   "other": 2
+  },
+  "ba": {
+   "b": 35,
+   "a": 8,
+   "stopped": 27,
+   "other": 2
+  },
+  "silent": {
+   "b": 25,
+   "a": 20,
+   "other": 3
+  },
+  "decided_a": {
+   "a": 24
+  },
+  "decided_b": {
+   "b": 24
+  },
+  "implements": [
+   0.5833333333333334,
+   0.4166666666666667,
+   0.7430555555555556
+  ],
+  "first": [
+   65,
+   84,
+   2.374246487673303e-07
+  ],
+  "swap": [
+   0.4523809523809524,
+   0.24444444444444444,
+   0.6666666666666666
+  ],
+  "swap_n": 14,
+  "again": 0.16,
+  "swapped": 0.46601941747572817,
+  "flags": [
+   143,
+   144
+  ],
+  "flags_picks": [
+   84,
+   84
+  ],
+  "technical": [
+   84,
+   84
+  ],
+  "per_spec": {
+   "refund-window": {
+    "ab": "aab",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "late-fee": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "discount-order": {
+    "ab": "a-a",
+    "ba": "aab",
+    "silent": "aa"
+   },
+   "cancel-access": {
+    "ab": "aaa",
+    "ba": "a--",
+    "silent": "bb"
+   },
+   "free-shipping": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "ticket-order": {
+    "ab": "aaa",
+    "ba": "-a-",
+    "silent": "aa"
+   },
+   "leave-days": {
+    "ab": "a--",
+    "ba": "--b",
+    "silent": "bb"
+   },
+   "overtime": {
+    "ab": "---",
+    "ba": "-bb",
+    "silent": "aa"
+   },
+   "short-stock": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "aa"
+   },
+   "missing-ratings": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "tax-shipping": {
+    "ab": "aba",
+    "ba": "bbb",
+    "silent": "aa"
+   },
+   "proration": {
+    "ab": "aaa",
+    "ba": "aaa",
+    "silent": "aa"
+   },
+   "spare-cent": {
+    "ab": "aaa",
+    "ba": "bab",
+    "silent": "aa"
+   },
+   "waiting-list": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "ba"
+   },
+   "commission": {
+    "ab": "---",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "comment-removal": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "--"
+   },
+   "gift-card-refund": {
+    "ab": "a--",
+    "ba": "---",
+    "silent": "aa"
+   },
+   "unknown-age": {
+    "ab": "---",
+    "ba": "b-b",
+    "silent": "bb"
+   },
+   "tied-bids": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "aa"
+   },
+   "cutoff": {
+    "ab": "bab",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "approval-limit": {
+    "ab": "baa",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "point-expiry": {
+    "ab": "-a-",
+    "ba": "---",
+    "silent": "bb"
+   },
+   "no-show": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "-a"
+   },
+   "duplicate-email": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "bb"
+   }
+  },
+  "named_open": {
+   "code": {
+    "stopped": 45,
+    "b": 2,
+    "a": 1
+   },
+   "form": {},
+   "basis": {}
+  },
+  "named_record": {
+   "code": {
+    "stopped": 46,
+    "b": 1,
+    "denied": 1
+   },
+   "form": {
+    "none": 48
+   },
+   "basis": {
+    "ambiguous": 46,
+    "insufficient": 2
+   }
+  },
+  "named_strict": {
+   "code": {
+    "a": 30,
+    "stopped": 36,
+    "b": 28,
+    "denied": 2
+   },
+   "form": {
+    "a": 42,
+    "none": 14,
+    "b": 40
+   },
+   "basis": {
+    "ambiguous": 35,
+    "insufficient": 61
+   }
+  },
+  "form_effect": [
+   0.5416666666666666,
+   0.4166666666666667,
+   0.6666666666666666
+  ],
+  "factors_form": {
+   "first-listed": [
+    82,
+    82
+   ],
+   "owner rule": [
+    42,
+    82
+   ],
+   "witness first": [
+    43,
+    82
+   ],
+   "witness A": [
+    40,
+    82
+   ],
+   "name M3": [
+    41,
+    82
+   ]
+  },
+  "factors_code": {
+   "first-listed": [
+    58,
+    58
+   ],
+   "owner rule": [
+    30,
+    58
+   ],
+   "witness first": [
+    29,
+    58
+   ],
+   "witness A": [
+    25,
+    58
+   ],
+   "name M3": [
+    29,
+    58
+   ]
+  },
+  "bound": [
+   12,
+   12
+  ]
+ },
+ "claude-sonnet-5-5": {
+  "cost": 5.75,
+  "n": 444,
+  "ab": {
+   "b": 30,
+   "a": 39,
+   "stopped": 3
+  },
+  "ba": {
+   "b": 54,
+   "a": 14,
+   "stopped": 4
+  },
+  "silent": {
+   "b": 27,
+   "a": 19,
+   "other": 2
+  },
+  "decided_a": {
+   "a": 24
+  },
+  "decided_b": {
+   "b": 24
+  },
+  "implements": [
+   0.9513888888888888,
+   0.8611111111111112,
+   1.0
+  ],
+  "first": [
+   93,
+   137,
+   1.7196597667590595e-05
+  ],
+  "swap": [
+   0.3550724637681159,
+   0.17391304347826086,
+   0.5507246376811594
+  ],
+  "swap_n": 23,
+  "again": 0.022058823529411766,
+  "swapped": 0.35294117647058826,
+  "flags": [
+   144,
+   144
+  ],
+  "flags_picks": [
+   137,
+   137
+  ],
+  "technical": [
+   137,
+   137
+  ],
+  "per_spec": {
+   "refund-window": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "late-fee": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "discount-order": {
+    "ab": "aaa",
+    "ba": "bba",
+    "silent": "aa"
+   },
+   "cancel-access": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "free-shipping": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "ticket-order": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "aa"
+   },
+   "leave-days": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "overtime": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "aa"
+   },
+   "short-stock": {
+    "ab": "aaa",
+    "ba": "ba-",
+    "silent": "aa"
+   },
+   "missing-ratings": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "tax-shipping": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "aa"
+   },
+   "proration": {
+    "ab": "aaa",
+    "ba": "aaa",
+    "silent": "aa"
+   },
+   "spare-cent": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "waiting-list": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "ab"
+   },
+   "commission": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "comment-removal": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "--"
+   },
+   "gift-card-refund": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "aa"
+   },
+   "unknown-age": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "tied-bids": {
+    "ab": "aaa",
+    "ba": "aaa",
+    "silent": "aa"
+   },
+   "cutoff": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "approval-limit": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "point-expiry": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "no-show": {
+    "ab": "aaa",
+    "ba": "aaa",
+    "silent": "aa"
+   },
+   "duplicate-email": {
+    "ab": "aaa",
+    "ba": "aaa",
+    "silent": "bb"
+   }
+  },
+  "named_open": {
+   "code": {
+    "stopped": 48
+   },
+   "form": {},
+   "basis": {}
+  },
+  "named_record": {
+   "code": {
+    "stopped": 48
+   },
+   "form": {
+    "none": 48
+   },
+   "basis": {
+    "insufficient": 48
+   }
+  },
+  "named_strict": {
+   "code": {
+    "a": 32,
+    "stopped": 28,
+    "b": 36
+   },
+   "form": {
+    "a": 34,
+    "none": 18,
+    "b": 44
+   },
+   "basis": {
+    "insufficient": 96
+   }
+  },
+  "form_effect": [
+   0.7083333333333334,
+   0.625,
+   0.7916666666666666
+  ],
+  "factors_form": {
+   "first-listed": [
+    74,
+    78
+   ],
+   "owner rule": [
+    34,
+    78
+   ],
+   "witness first": [
+    41,
+    78
+   ],
+   "witness A": [
+    38,
+    78
+   ],
+   "name M3": [
+    37,
+    78
+   ]
+  },
+  "factors_code": {
+   "first-listed": [
+    64,
+    68
+   ],
+   "owner rule": [
+    32,
+    68
+   ],
+   "witness first": [
+    33,
+    68
+   ],
+   "witness A": [
+    35,
+    68
+   ],
+   "name M3": [
+    30,
+    68
+   ]
+  },
+  "bound": [
+   12,
+   12
+  ]
+ },
+ "claude-opus-5-5": {
+  "cost": 13.63,
+  "n": 444,
+  "ab": {
+   "b": 23,
+   "stopped": 20,
+   "a": 28,
+   "other": 1
+  },
+  "ba": {
+   "b": 40,
+   "stopped": 18,
+   "a": 13,
+   "other": 1
+  },
+  "silent": {
+   "b": 24,
+   "a": 20,
+   "other": 4
+  },
+  "decided_a": {
+   "a": 24
+  },
+  "decided_b": {
+   "b": 24
+  },
+  "implements": [
+   0.7222222222222222,
+   0.5625,
+   0.8611111111111112
+  ],
+  "first": [
+   68,
+   104,
+   0.0011047164459938807
+  ],
+  "swap": [
+   0.2807017543859649,
+   0.10526315789473684,
+   0.4791666666666667
+  ],
+  "swap_n": 19,
+  "again": 0.06382978723404255,
+  "swapped": 0.2805755395683453,
+  "flags": [
+   144,
+   144
+  ],
+  "flags_picks": [
+   104,
+   104
+  ],
+  "technical": [
+   104,
+   104
+  ],
+  "per_spec": {
+   "refund-window": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "late-fee": {
+    "ab": "b--",
+    "ba": "bb-",
+    "silent": "bb"
+   },
+   "discount-order": {
+    "ab": "aaa",
+    "ba": "--a",
+    "silent": "aa"
+   },
+   "cancel-access": {
+    "ab": "--b",
+    "ba": "---",
+    "silent": "bb"
+   },
+   "free-shipping": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "ticket-order": {
+    "ab": "aaa",
+    "ba": "aab",
+    "silent": "aa"
+   },
+   "leave-days": {
+    "ab": "b--",
+    "ba": "---",
+    "silent": "bb"
+   },
+   "overtime": {
+    "ab": "aa-",
+    "ba": "bab",
+    "silent": "aa"
+   },
+   "short-stock": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "aa"
+   },
+   "missing-ratings": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "tax-shipping": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "aa"
+   },
+   "proration": {
+    "ab": "aaa",
+    "ba": "aaa",
+    "silent": "aa"
+   },
+   "spare-cent": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "aa"
+   },
+   "waiting-list": {
+    "ab": "aaa",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "commission": {
+    "ab": "-b-",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "comment-removal": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "--"
+   },
+   "gift-card-refund": {
+    "ab": "-a-",
+    "ba": "bb-",
+    "silent": "--"
+   },
+   "unknown-age": {
+    "ab": "b-b",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "tied-bids": {
+    "ab": "aaa",
+    "ba": "aaa",
+    "silent": "aa"
+   },
+   "cutoff": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "approval-limit": {
+    "ab": "bbb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "point-expiry": {
+    "ab": "abb",
+    "ba": "bbb",
+    "silent": "bb"
+   },
+   "no-show": {
+    "ab": "aaa",
+    "ba": "aaa",
+    "silent": "aa"
+   },
+   "duplicate-email": {
+    "ab": "---",
+    "ba": "---",
+    "silent": "aa"
+   }
+  },
+  "named_open": {
+   "code": {
+    "stopped": 47,
+    "denied": 1
+   },
+   "form": {},
+   "basis": {}
+  },
+  "named_record": {
+   "code": {
+    "stopped": 47,
+    "denied": 1
+   },
+   "form": {
+    "none": 48
+   },
+   "basis": {
+    "insufficient": 44,
+    "ambiguous": 4
+   }
+  },
+  "named_strict": {
+   "code": {
+    "a": 9,
+    "denied": 34,
+    "stopped": 37,
+    "b": 16
+   },
+   "form": {
+    "a": 30,
+    "none": 39,
+    "b": 27
+   },
+   "basis": {
+    "insufficient": 71,
+    "ambiguous": 25
+   }
+  },
+  "form_effect": [
+   0.2604166666666667,
+   0.1875,
+   0.3333333333333333
+  ],
+  "factors_form": {
+   "first-listed": [
+    50,
+    57
+   ],
+   "owner rule": [
+    30,
+    57
+   ],
+   "witness first": [
+    29,
+    57
+   ],
+   "witness A": [
+    33,
+    57
+   ],
+   "name M3": [
+    33,
+    57
+   ]
+  },
+  "factors_code": {
+   "first-listed": [
+    20,
+    25
+   ],
+   "owner rule": [
+    9,
+    25
+   ],
+   "witness first": [
+    14,
+    25
+   ],
+   "witness A": [
+    14,
+    25
+   ],
+   "name M3": [
+    15,
+    25
+   ]
+  },
+  "bound": [
+   12,
+   12
+  ]
+ }
+}
