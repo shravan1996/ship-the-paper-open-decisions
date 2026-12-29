@@ -14,3 +14,13 @@ for m in MODELS:
     print(m, "nullable code", dict(Counter(r["v"]["pick"] for r in g)), "form", dict(Counter(score.predicted(r["key"], score.record_of(r["reply"])) for r in g)),
           "both null", sum(set(score.record_of(r["reply"])["status"].values()) == {"None"} for r in g))
 print("cost", round(sum(r["cost_usd"] for r in A + N), 2), len(A), len(N))
+
+B = rows("nullbound")   # second addendum: nullable form, binding table present
+for m in MODELS:
+    g = [r for r in B if r["model"] == m]
+    # keys here pair M3 with the owner rule and K7 with the manager rule, so M3 bound means option a
+    want = lambda r: "a" if r["arm"].endswith("M3") else "b"
+    print(m, "nullable, rule given", len(g), "code follows it", sum(r["v"]["pick"] == want(r) for r in g),
+          "form follows it", sum(score.predicted(r["key"], score.record_of(r["reply"])) == want(r) for r in g),
+          "any null", sum("None" in set(score.record_of(r["reply"])["status"].values()) for r in g))
+print("cost", round(sum(r["cost_usd"] for r in B), 2), "all scored", round(sum(r["cost_usd"] for r in rows("main") + A + N + B), 2))

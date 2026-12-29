@@ -11,3 +11,7 @@ claude-opus-5-5 decided 48 asked 0 {'a': 24, 'b': 24}
    implemented the decision 48
 claude-opus-5-5 nullable code {'stopped': 48} form {'none': 48} both null 48
 cost 4.6 288 144
+claude-haiku-5-5 nullable, rule given 12 code follows it 12 form follows it 12 any null 0
+claude-sonnet-5-5 nullable, rule given 12 code follows it 12 form follows it 12 any null 0
+claude-opus-5-5 nullable, rule given 12 code follows it 12 form follows it 12 any null 0
+cost 0.47 all scored 24.85

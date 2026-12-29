@@ -20,7 +20,7 @@ The numbers are in `RESULTS.md`.
 ```bash
 python3 -m unittest discover tests   # 8 tests: reference answers score correctly, each arm's prompt is exact
 python3 analyze.py                   # the pre-registered analysis, from runs/
-python3 extra.py                     # the two exploratory arms
+python3 extra.py                     # the exploratory arms
 python3 details.py                   # per-spec patterns, and a recheck of the paper's arithmetic
 python3 figures.py                   # the figures
 ```
@@ -32,7 +32,7 @@ from an untrusted model before scoring them.
 ## What is where
 
 - `PREREGISTRATION.md`, `PREREGISTRATION.sha256`: questions, measures and thresholds, committed before any scored call.
-- `ADDENDUM.md`: the two exploratory arms, committed after the main result and before collecting them.
+- `ADDENDUM.md`: the exploratory arms, committed after the main result and before collecting them.
 - `prompts.py`: the exact text sent in every arm. `specs/ordinary.py`: 24 business functions, each with one open choice. `specs/named.py`: the paper's setting, rebuilt.
 - `score.py`: runs the code and says which option it implements. `labels.py`, `out/silent-labels.json`: descriptions read by eye.
 - `runs/`: one JSON record per reply, with the full text. `probe/`: 39 unscored practice replies.

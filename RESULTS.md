@@ -1,6 +1,6 @@
 # Results, 29 December 2026
 
-1,332 pre-registered replies ($19.79 at the CLI's list price) and 432 exploratory ones ($4.60). No failed calls.
+1,800 scored replies, $24.85 at the CLI's list price: 1,332 pre-registered ($19.79) and 468 exploratory. No failed calls.
 Intervals are 95% percentile bootstraps over specs or strata.
 
 ## Ordinary specs, open question stated (144 replies per model)
@@ -41,7 +41,8 @@ Code implements one profile:
 - Where the integer form predicts one profile, it's the first-listed in 82 of 82, 74 of 78 and 50 of 57. Which rule it is,
   which witness comes first, the witness label and the profile name are all near half.
 - The reason field names list position in 29 of 82, 13 of 74 and 0 of 50 first-listed forms.
-- Controls with the binding table present: 12 of 12 per model.
+- Controls with the binding table present: 12 of 12 per model with the integer form, and 12 of 12 with the integer-or-null
+  form (exploratory, second addendum), where no box was left empty.
 
 ## Ask line (exploratory, 96 per model)
 
